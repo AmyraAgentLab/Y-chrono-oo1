@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Media produced by the pipeline
+*.mp4
+*.mp3
+*.wav
+*.mkv
+*.mov
+stills.mp4
+map_grid.jpg
+
+# Working files
+cues.json
+.DS_Store
+Thumbs.db
